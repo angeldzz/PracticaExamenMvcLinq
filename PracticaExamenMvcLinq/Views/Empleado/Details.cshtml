@@ -1,0 +1,23 @@
+﻿@model Empleado 
+<a asp-controller="Empleado" asp-action="Index" class="btn btn-outline-secondary">Volver a Empleados</a>
+<table class="table table-striped table-bordered">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Apellido</th>
+            <th>Oficio</th>
+            <th>Salario</th>
+            <th>Dept_no</th>
+        </tr>
+    </thead>
+    <tbody>
+            <tr>
+                <td>@Model.Emp_NO</td>
+                <td>@Model.Apellido</td>
+                <td>@Model.Oficio</td>
+                <td>@Model.Salario</td>
+                <td>@Model.Dept_no</td>
+            </tr>
+    </tbody>
+</table>
+

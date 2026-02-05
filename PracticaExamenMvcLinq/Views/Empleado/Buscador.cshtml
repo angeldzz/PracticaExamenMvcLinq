@@ -1,0 +1,43 @@
+﻿@model EmpleadosResumenOficio
+
+<form method="post">
+    <select name="oficio" class="form-select">
+        @foreach (string oficio in ViewBag.Oficios)
+        {
+            <option value="@oficio">@oficio</option>
+        }
+    </select>
+    <button type="submit" class="btn btn-primary">Buscar</button>
+</form>
+@if(Model != null){
+    <h1>Resumen Empleados de oficio @ViewBag.Oficio</h1>
+    <p>Salario maximo: @Model.maximoSalario</p>
+    <p>Salario minimo: @Model.minimoSalario</p>
+    <p>Media salarial: @Model.mediaSalario</p>
+    <table class="table table-striped table-bordered">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Apellido</th>
+                <th>Oficio</th>
+                <th>Salario</th>
+                <th>Dept_no</th>
+                <th>ACCIONES</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var empleado in Model.Empleados)
+            {
+                <tr>
+                    <td>@empleado.Emp_NO</td>
+                    <td>@empleado.Apellido</td>
+                    <td>@empleado.Oficio</td>
+                    <td>@empleado.Salario</td>
+                    <td>@empleado.Dept_no</td>
+                    <td>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

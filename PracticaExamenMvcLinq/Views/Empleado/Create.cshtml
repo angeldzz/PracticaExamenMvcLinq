@@ -1,0 +1,19 @@
+﻿<h1>Create Empleado</h1>
+<form method="post">
+    <label class="form-label">Empleado Emp_NO: </label>
+    <input type="text" class="form-control" name="Emp_NO" />
+    <label class="form-label">Empleado Apellido: </label>
+    <input type="text" class="form-control" name="Apellido" />
+    <label class="form-label">Empleado Oficio: </label>
+    <input type="text" class="form-control" name="Oficio"/>
+    <label class="form-label">Empleado Salario: </label>
+    <input type="text" class="form-control" name="Salario"/>
+    <label class="form-label">Empleado Dept_no: </label>
+    <select name="Dept_no">
+        @foreach (int deptNo in ViewBag.Departamentos)
+            {
+            <option value="@deptNo">@deptNo</option>
+            }
+        </select>
+    <button type="submit" class="btn btn-primary">Crear</button>
+</form>

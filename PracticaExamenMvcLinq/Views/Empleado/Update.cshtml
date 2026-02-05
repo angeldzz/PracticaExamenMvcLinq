@@ -1,0 +1,15 @@
+﻿@model Empleado
+<h1>Update Empleado</h1>
+<form method="post">
+    <label class="form-label">Empleado Emp_NO: </label>
+    <input type="text" class="form-control" name="Emp_NO" value="@Model.Emp_NO" readonly/>
+    <label class="form-label">Empleado Apellido: </label>
+    <input type="text" class="form-control" name="Apellido" value="@Model.Apellido" />
+    <label class="form-label">Empleado Oficio: </label>
+    <input type="text" class="form-control" name="Oficio" value="@Model.Oficio" />
+    <label class="form-label">Empleado Salario: </label>
+    <input type="text" class="form-control" name="Salario" value="@Model.Salario" />
+    <label class="form-label">Empleado Dept_no: </label>
+    <input type="text" class="form-control" name="Dept_no" value="@Model.Dept_no" />
+    <button type="submit" class="btn btn-primary">Editar</button>
+</form>
